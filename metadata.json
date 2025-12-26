@@ -1,0 +1,5 @@
+{
+  "name": "EduPredict AI",
+  "description": "An advanced student performance prediction system using machine learning principles and Gemini AI to analyze academic success factors, visualize data preprocessing, and provide personalized intervention strategies based on the UCI Student Performance dataset.",
+  "requestFramePermissions": []
+}
